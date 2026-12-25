@@ -3,9 +3,9 @@
 <p align="center"><b>Frontend Developer · UI/UX Design · React · Product Development</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sohanganji006"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sohan.ganji2151@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://wa.me/918459833983"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/sohanganji006"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/linkedin-icon.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sohan.ganji2151@gmail.com"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gmail.svg" alt="Gmail" height="40" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/918459833983"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/whatsapp-icon.svg" alt="WhatsApp" height="40" /></a>
 </p>
 
 <p align="center"><i>"Always curious, building, and improving."</i></p>
@@ -32,9 +32,12 @@ My main interests are:
 
 ### 🎓 Academics
 
-| Institution | Degree | Expected Graduation |
-|:--|:--|:-:|
-| Indian Institute of Information Technology, Nagpur | B.Tech, CSE (HCI & Gaming Technology) | 2028 |
+| Institution | Degree | CGPA / Percentage |
+|:--|:--|--:|
+| Indian Institute of Information Technology, Nagpur | B.Tech, CSE (HCI & Gaming Technology) | **7.54 / 10** |
+| Resonance Gurukul, Hyderabad | Class 12th | **96.2%** |
+
+**Expected Graduation:** 2028
 
 <br>
 
@@ -83,19 +86,9 @@ My main interests are:
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sohanganji&theme=dracula&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
 </p>
-
-
 <br>
 
 ---
-
-<h3 align="center">Let's Connect!</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sohanganji006">LinkedIn</a> ·
-  <a href="https://github.com/SohanGanji">GitHub</a> ·
-  <a href="mailto:sohan.ganji2151@gmail.com">Email</a>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
