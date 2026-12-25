@@ -84,8 +84,12 @@ My main interests are:
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sohanganji&theme=dracula&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sohanganji&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&stroke=30363D&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=9198A1&dates=9198A1">
+    <img src="https://streak-stats.demolab.com/?user=sohanganji&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&sideLabels=59636E&dates=59636E" alt="GitHub Streak" width="70%" />
+  </picture>
 </p>
+
 <br>
 
 ---
