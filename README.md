@@ -34,7 +34,7 @@ My main interests are:
 
 | Institution | Degree | CGPA / Percentage |
 |:--|:--|--:|
-| Indian Institute of Information Technology, Nagpur | B.Tech, CSE (HCI & Gaming Technology) | **7.54 / 10** |
+| Indian Institute of Information Technology, Nagpur | B.Tech, CSE (HCI & Gaming Technology) | **7.61  / 10** |
 | Resonance Gurukul, Hyderabad | Class 12th | **96.2%** |
 
 **Expected Graduation:** 2028
